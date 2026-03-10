@@ -1,4 +1,8 @@
 .env
+# db/webhooks.db
+
 venv/
 .vscode/
 __ignore/
+db/
+__pycache__
