@@ -1,0 +1,32 @@
+{
+    "type": "post_call_transcription",
+    "event_timestamp": 1700000000,
+    "data": {
+        "conversation_id": "test-conv-001",
+        "agent_id": "test-agent-001",
+        "user_id": "test-user-001",
+        "status": "done",
+        "metadata": {
+            "call_duration_secs": 120,
+            "cost": 45
+        },
+        "analysis": {
+            "call_successful": "success",
+            "transcript_summary": "The caller asked about pricing.",
+            "data_collection_results": {
+                "name": {
+                    "value": "Jane Smith"
+                },
+                "email": {
+                    "value": "jane@example.com"
+                },
+                "preferred_time": {
+                    "value": "Tuesday afternoon"
+                },
+                "message": {
+                    "value": "Interested in the premium plan."
+                }
+            }
+        }
+    }
+}
